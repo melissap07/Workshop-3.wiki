@@ -18,7 +18,7 @@ Tank monitoring systems use telemetry equipment and sensors to automatically acc
 
 These systems utilize IoT devices and various connectivity options, such as Wi-Fi, LoRaWAN, NB-IoT, cellular, and radio networks, to transmit data to a central system or cloud-based platform. IoT sensors can be installed either inside or outside the tank. 
 
-**- Initial design considerations**
+
 
 **Initial Design Considerations for Tank Monitoring HMI**
 

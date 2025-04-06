@@ -42,8 +42,20 @@ These systems utilize IoT devices and various connectivity options, such as Wi-F
 ## CODESYS Implementation
 ### HMI Design
 - Screenshots of your HMI interface
+1. HMI with the empty tank.
+![image](https://github.com/user-attachments/assets/c2254014-8c6f-4068-b415-097188f824a6)
+
+2. HMI with the level.
+![image](https://github.com/user-attachments/assets/0e5103de-0cd3-4339-a8c8-b270823b6ac4)
+
+3. HMI with medium level.
+![image](https://github.com/user-attachments/assets/148e20d9-1e46-4e29-8eec-38da75574a34)
+
+4. HMI with high level.
+![image](https://github.com/user-attachments/assets/35184cb4-df09-489f-858c-0c2614bbe319)
+
 - Description of interface elements (buttons, indicators, etc.)
-- Color scheme and layout rationale
+
 
 ### Logic Circuit Design
 - Ladder logic diagrams (exported from CODESYS)

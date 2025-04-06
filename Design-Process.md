@@ -42,6 +42,7 @@ These systems utilize IoT devices and various connectivity options, such as Wi-F
 ## CODESYS Implementation
 ### HMI Design
 - Screenshots of your HMI interface
+
 1. HMI with the empty tank.
 ![image](https://github.com/user-attachments/assets/c2254014-8c6f-4068-b415-097188f824a6)
 

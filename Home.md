@@ -6,6 +6,8 @@
 **Course**: Automation and process control.
 **Date**: April 7th 2025
 
+[W3 (1).pdf](https://github.com/user-attachments/files/19621611/W3.1.pdf)
+
 ## Project Components
 1. HMI Design in CODESYS
 2. Hardware Validation with OpenPLC

@@ -45,7 +45,7 @@ These systems utilize IoT devices and various connectivity options, such as Wi-F
 1. HMI with the empty tank.
 ![image](https://github.com/user-attachments/assets/c2254014-8c6f-4068-b415-097188f824a6)
 
-2. HMI with the level.
+2. HMI with low level.
 ![image](https://github.com/user-attachments/assets/0e5103de-0cd3-4339-a8c8-b270823b6ac4)
 
 3. HMI with medium level.

@@ -14,3 +14,5 @@ Below you will find all the references used in this Workshop #3.
 * “2.4 Physical addressing – autonomy.” https://autonomylogic.com/docs/2-4-physical-addressing/ 
 
 * “Arduino, using analog for digital inputs,” OpenPLC Forum. https://openplc.discussion.community/post/arduino-using-analog-for-digital-inputs-12388936
+
+* “Online Karnaugh map solver with circuit for up to 6 variables.” http://www.32x8.com/index.html

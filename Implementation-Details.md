@@ -4,7 +4,7 @@
 - Software version used: V3.5 SP 20 Patch 5
 
 ## OpenPLC Configuration
-- Hardware components used
+Hardware components used in the project.
 
 - **Sensors**: 
   - Dip Switch that simulates the status of the "sensors".
@@ -12,5 +12,6 @@
   - LED indicators.
 
 - Photographs of physical setup
+
 FOTOS ACA
 

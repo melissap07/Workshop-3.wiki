@@ -12,7 +12,12 @@
 
 
 ## Project Components
-1. HMI Design in CODESYS
-2. Hardware Validation with OpenPLC
-3. System Documentation
-4. Video Demonstration
+* [Design Process](Design-Process)
+
+* [Implementation Details](Implementation-Details)
+
+* [Team Collaboration](Team-Collaboration)
+
+* [Technical Documentation](Technical-Documentation)
+
+* [Video Demonstration](Video-Demonstration)

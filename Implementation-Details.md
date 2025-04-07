@@ -121,7 +121,8 @@ Below you will find the PDF for the ladder implemented in OpenPLC.
 
 - Photographs of physical setup
 
-FOTOS ACA
+![Imagen de WhatsApp 2025-04-06 a las 20 13 33_5b1ca8d5](https://github.com/user-attachments/assets/d16c59d6-6609-4fac-825f-5a16df2b902b)
 
+![Imagen de WhatsApp 2025-04-06 a las 20 13 33_27375802](https://github.com/user-attachments/assets/7aaa83c8-c349-485d-bc07-dfef1b408115)
 
-
+![Imagen de WhatsApp 2025-04-06 a las 20 13 34_693a8188](https://github.com/user-attachments/assets/53e8c6fb-c088-4de0-b2ed-4a7e2337e942)

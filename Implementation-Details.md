@@ -39,6 +39,58 @@ Conceptually, it makes sense, since all this expression is saying is that we sho
 
 ## OpenPLC Configuration
 
+We maintained the same core control logic from our CODESYS design but adapted it for hardware implementation through OpenPLC. The key modification involved adding three analog inputs to accommodate our sensor requirements, since we exhausted the Arduino's digital pins.
+
+The essential variables we configured in OpenPLC were:
+
+IN_B1 (%IW0) - Tank Zone 1 level (Arduino A0)
+
+IN_B2 (%IW1) - Tank Zone 2 level (Arduino A1)
+
+IN_B3 (%IW2) - Tank Zone 3 level (Arduino A2)
+
+
+| #  | Name         | Type  | Class | Location   | Description                        |
+|----|--------------|-------|-------|------------|------------------------------------|
+| 1  | `BTN_ON`     | Local | `BOOL`| `%IX0.0`    | Turn on system                     |
+| 2  | `BTN_OFF`    | Local | `BOOL`| `%IX0.1`    | Turn off system                    |
+| 3  | `UP`         | Local | `BOOL`| `%IX0.2`    | Water level goes up                |
+| 4  | `DOWN`       | Local | `BOOL`| `%IX0.3`    | Water level goes down              |
+| 5  | `B1`         | Local | `BOOL`|            | Sensor low is on                   |
+| 6  | `B2`         | Local | `BOOL`|            | Sensor Medium is on                |
+| 7  | `B3`         | Local | `BOOL`|            | Sensor High is on                  |
+| 8  | `H1`         | Local | `BOOL`| `%QX0.0`    | Correct level                      |
+| 9  | `H2`         | Local | `BOOL`| `%QX0.1`    | Low                                |
+| 10 | `H3`         | Local | `BOOL`| `%QX0.2`    | Very High                          |
+| 11 | `H4`         | Local | `BOOL`| `%QX0.3`    | Empty                              |
+| 12 | `H5`         | Local | `BOOL`| `%QX0.4`    | Error                              |
+| 13 | `IR_ON`      | Local | `BOOL`|            | Relay used for ON Latch            |
+| 14 | `IR_HIGH`    | Local | `BOOL`|            | Relay Indicate High Level          |
+| 15 | `IR_MEDIUM`  | Local | `BOOL`|            | Relay Indicate Medium Level        |
+| 16 | `IR_LOW`     | Local | `BOOL`|            | Relay Indicate Low Level           |
+| 17 | `LVL_1`      | Local | `BOOL`| `%QX0.5`    | Water is low                       |
+| 18 | `LVL_2`      | Local | `BOOL`| `%QX0.6`    | Water is medium                    |
+| 19 | `LVL_3`      | Local | `BOOL`| `%QX0.7`    | Water is high                      |
+| 20 | `IN_B1`      | Local | `UINT`| `%IW0`      | Analog input for B1 state          |
+| 21 | `IN_B2`      | Local | `UINT`| `%IW1`      | Analog input for B2 state          |
+| 22 | `IN_B3`      | Local | `UINT`| `%IW2`      | Analog input for B3 state          |
+
+To emulate three water level sensors (B1, B2, B3), we mapped analog inputs in OpenPLC:
+
+| #  | Name | Type  | Class | Location | Description                          | Hardware Pin | 
+|----|----------|--------|-----------|-----------------|--------------------------------------|--------------|
+| 20 | `IN_B1`  | Local  | `UINT`    | `%IW0`          | Analog input for B1 state      | Arduino A0   | 
+| 21 | `IN_B2`  | Local  | `UINT`    | `%IW1`          | Analog input for B1 state          | Arduino A1   | 
+| 22 | `IN_B3`  | Local  | `UINT`    | `%IW2`          | Analog input for B3 state          | Arduino A2   | 
+
+
+***
+
+Below you will find the PDF for the ladder implemented in OpenPLC.
+[LADDERWS3.pdf](https://github.com/user-attachments/files/19624524/LADDERWS3.pdf)
+
+***
+
 
 ## Prototype Assembly  
 
@@ -70,5 +122,6 @@ Conceptually, it makes sense, since all this expression is saying is that we sho
 - Photographs of physical setup
 
 FOTOS ACA
+
 
 

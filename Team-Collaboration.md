@@ -26,9 +26,7 @@ May 6 | Final testing, video recording, and documentation. | Both: Filmed demo/M
  
 **1. Arduino Port Limitations**
 
-Problem:
-
-Needed 8 digital I/O ports for sensors/actuators, but our Arduino Uno only had 12 reliable digital pins.
+Problem:Needed 8 digital I/O ports for sensors/actuators, but our Arduino Uno only had 12 reliable digital pins.
 
 Solution: Mapped 3 critical sensors (dip switch that emulates sensors) to analog pins A0-A1-A2 configured as digital.
 
